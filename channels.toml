@@ -581,3 +581,11 @@ content = ["学習", "語り"]
 sign = ""
 signer = ""
 note = "木村晴美さんの個人チャンネル。手話の文法解説や対談"
+
+[[channel]]
+id = "UCQjT_8lzCldaYrvtqV5t7uQ"
+name = "わいぷる"
+content = ["エンタメ", "語り"]
+sign = ""
+signer = ""
+note = "ろう者と聴者のペアが手話で雑談・企画・ゲスト回を届ける"
