@@ -589,3 +589,11 @@ content = ["エンタメ", "語り"]
 sign = ""
 signer = ""
 note = "ろう者と聴者のペアが手話で雑談・企画・ゲスト回を届ける"
+
+[[channel]]
+id = "UC2x71aohLwdokjMEmzXBehA"
+name = "deafyamaチャンネル"
+content = ["語り", "ニュース"]
+sign = ""
+signer = "ろう者（概要に記載）"
+note = "ろう者が手話で社会の話題やデフリンピック、地域の出来事などを語る個人チャンネル"
