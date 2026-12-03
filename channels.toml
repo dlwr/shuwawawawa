@@ -597,3 +597,11 @@ content = ["語り", "ニュース"]
 sign = ""
 signer = "ろう者（概要に記載）"
 note = "ろう者が手話で社会の話題やデフリンピック、地域の出来事などを語る個人チャンネル"
+
+[[channel]]
+id = "UCF1c3NeYcfAODGeUmYXeYPg"
+name = "ゆってぃ│ 手話で教える英語講師"
+content = ["学習"]
+sign = ""
+signer = ""
+note = "すべての動画に手話と字幕をつけて、英検対策や英語学習を解説する"
