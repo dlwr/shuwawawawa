@@ -605,3 +605,11 @@ content = ["学習"]
 sign = ""
 signer = ""
 note = "すべての動画に手話と字幕をつけて、英検対策や英語学習を解説する"
+
+[[channel]]
+id = "UCuGXy9vazAJYSQITzflM21g"
+name = "デフまろん【手話】"
+content = ["学習"]
+sign = ""
+signer = "ろう者（先天性の感音難聴と概要に記載）"
+note = "「１６」の手話のように、手話の単語を1つずつ紹介する手話辞典のようなチャンネル"
