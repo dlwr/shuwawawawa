@@ -613,3 +613,11 @@ content = ["学習"]
 sign = ""
 signer = "ろう者（先天性の感音難聴と概要に記載）"
 note = "「１６」の手話のように、手話の単語を1つずつ紹介する手話辞典のようなチャンネル"
+
+[[channel]]
+id = "UCxbqtbAgPpmVciRtukskQLw"
+name = "公益社団法人 大阪聴力障害者協会"
+content = ["学習", "ニュース"]
+sign = ""
+signer = ""
+note = "防災用語などを手話と字幕で解説する大阪の聴覚障害者団体"
