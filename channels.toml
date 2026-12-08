@@ -621,3 +621,11 @@ content = ["学習", "ニュース"]
 sign = ""
 signer = ""
 note = "防災用語などを手話と字幕で解説する大阪の聴覚障害者団体"
+
+[[channel]]
+id = "UC6esnbkPB1glfmXUsxKuSZQ"
+name = "長崎県聴覚障害者情報センター"
+content = ["ニュース", "語り"]
+sign = ""
+signer = ""
+note = "手話での新年の挨拶・防災情報・行事紹介「みんね！ながさき」など（公的系）"
