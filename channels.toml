@@ -637,3 +637,11 @@ content = ["学習", "ニュース", "語り"]
 sign = ""
 signer = ""
 note = "聴覚障害者支援団体サイレントボイスの広報。手話で話題を語る「マンスリー手話便」など"
+
+[[channel]]
+id = "UC1cgu3Fa52Z-EfXAFtYdiqw"
+name = "中平哲夫"
+content = ["エンタメ"]
+sign = ""
+signer = "聴覚障害者"
+note = "手話ドラマ（短編）を継続的に投稿"
