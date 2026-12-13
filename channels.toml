@@ -653,3 +653,27 @@ content = ["Vlog", "語り"]
 sign = ""
 signer = "ろう者"
 note = "手話が第一言語のろう者による日常・旅行・おでかけの短い手話動画"
+
+[[channel]]
+id = "UCnFSjQuVs0lMl5vBH2AcjoA"
+name = "自由気ままに手話ライフ♡"
+content = ["Vlog", "語り"]
+sign = ""
+signer = "聴覚障害者"
+note = "うまれつき耳が聞こえない福岡在住の方による、日常や手話言語条例の話題などの手話動画"
+
+[[channel]]
+id = "UCkNjtZObhYsZKFQveRvAVrg"
+name = "手話ゆんたく☆かーしー青木"
+content = ["ニュース", "語り"]
+sign = ""
+signer = "中途失聴者"
+note = "沖縄在住の中途失聴者が政治・社会の話題を手話で解説する「手話ゆんたく講座」"
+
+[[channel]]
+id = "UC3qdLzib_Z9tuhQcMS-5Q0Q"
+name = "かおりんワールド◡̈⃝岡本かおり"
+content = ["語り", "Vlog"]
+sign = ""
+signer = ""
+note = "講演・ワークショップの告知やろう文化の話題、夫婦の日常を手話で発信"
