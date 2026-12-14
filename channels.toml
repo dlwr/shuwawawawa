@@ -669,3 +669,19 @@ content = ["語り", "Vlog"]
 sign = ""
 signer = ""
 note = "講演・ワークショップの告知やろう文化の話題、夫婦の日常を手話で発信"
+
+[[channel]]
+id = "UCLJo3Su_QTVxqymh2yooDBQ"
+name = "デフノバ"
+content = ["Vlog", "語り"]
+sign = ""
+signer = "デフ当事者"
+note = "デフ当事者と手話で話す言語聴覚士が、デフの子どもたちと作るチャンネル。遊び・語り・日々の様子"
+
+[[channel]]
+id = "UCidZYSS9oA8SQzPk7ZfWHMg"
+name = "デフセクマイゴリラチャンネル"
+content = ["Vlog", "語り"]
+sign = ""
+signer = "デフ・セクマイ当事者（第一言語は手話と公表）"
+note = "台湾ワーホリ留学やLGBTQの情報、日常を第一言語の手話で発信"
