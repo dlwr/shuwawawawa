@@ -647,14 +647,6 @@ signer = "聴覚障害者"
 note = "手話ドラマ（短編）を継続的に投稿"
 
 [[channel]]
-id = "UC4YIkyipvSWH51CYnKgvHbg"
-name = "ゆりん"
-content = ["Vlog", "語り"]
-sign = ""
-signer = "ろう者"
-note = "手話が第一言語のろう者による日常・旅行・おでかけの短い手話動画"
-
-[[channel]]
 id = "UCnFSjQuVs0lMl5vBH2AcjoA"
 name = "自由気ままに手話ライフ♡"
 content = ["Vlog", "語り"]

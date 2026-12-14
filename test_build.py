@@ -304,5 +304,17 @@ class RenderTest(unittest.TestCase):
         self.assertIn('aria-pressed="false">学習<', self.html())
 
 
+class ChannelsTomlTest(unittest.TestCase):
+    def test_channel_ids_are_unique(self):
+        import tomllib
+        from collections import Counter
+
+        with open("channels.toml", "rb") as f:
+            channels = tomllib.load(f)["channel"]
+        dups = [i for i, n in Counter(c["id"] for c in channels).items() if n > 1]
+        self.assertEqual(dups, [])
+
+
 if __name__ == "__main__":
     unittest.main()
+
