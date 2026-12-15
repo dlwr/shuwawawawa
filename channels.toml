@@ -685,3 +685,11 @@ content = ["Vlog", "語り"]
 sign = ""
 signer = "デフ・セクマイ当事者（第一言語は手話と公表）"
 note = "台湾ワーホリ留学やLGBTQの情報、日常を第一言語の手話で発信"
+
+[[channel]]
+id = "UCdGU3IiskJOpvh2h4-zJfSw"
+name = "あっきーの03部屋"
+content = ["Vlog"]
+sign = ""
+signer = "ろう者"
+note = "九州各地のグルメ・旅を手話＋字幕で紹介"
