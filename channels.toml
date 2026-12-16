@@ -693,3 +693,19 @@ content = ["Vlog"]
 sign = ""
 signer = "ろう者"
 note = "九州各地のグルメ・旅を手話＋字幕で紹介"
+
+[[channel]]
+id = "UCD6u9sVa6kpwJyFBam9u9_Q"
+name = "うみんまぐゎー"
+content = ["エンタメ", "語り"]
+sign = "日本手話"
+signer = ""
+note = "沖縄から日本手話で発信。「ろうあるある」などのコント風動画"
+
+[[channel]]
+id = "UCqkz5guwXf4k77hIm39YuNQ"
+name = "みゆみゆの屋根裏"
+content = ["学習"]
+sign = ""
+signer = ""
+note = "手話単語のなりたちと、見たまま真似できる反転動画で学べるチャンネル（みゆみゆチャンネルの姉妹）"
