@@ -709,3 +709,19 @@ content = ["学習"]
 sign = ""
 signer = ""
 note = "手話単語のなりたちと、見たまま真似できる反転動画で学べるチャンネル（みゆみゆチャンネルの姉妹）"
+
+[[channel]]
+id = "UCTcxcZ6Lm5PU0R3Ry7cX60w"
+name = "手話通訳学科｜国立障害者リハビリテーションセンター学院"
+content = ["学習"]
+sign = ""
+signer = ""
+note = "手話通訳者養成の公式チャンネル。通訳教材・解説動画"
+
+[[channel]]
+id = "UCChKgcgVNfCT2wO1AJwNkGA"
+name = "オンライン手話大学"
+content = ["学習"]
+sign = ""
+signer = ""
+note = "手話検定対策の読み取り練習など、独学向けの手話学習動画"
