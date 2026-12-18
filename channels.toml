@@ -725,3 +725,11 @@ content = ["学習"]
 sign = ""
 signer = ""
 note = "手話検定対策の読み取り練習など、独学向けの手話学習動画"
+
+[[channel]]
+id = "UCRJZNfafxmt77lZ5RSsvm8g"
+name = "さとしゅわる"
+content = ["Vlog", "語り"]
+sign = ""
+signer = "ろう者・難聴者"
+note = "難聴とろうの世界を行き来してきた当事者の石川さとさん。手話動画で手話・ろうコミュニティ・街歩きなどを紹介"
