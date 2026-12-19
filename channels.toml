@@ -733,3 +733,19 @@ content = ["Vlog", "語り"]
 sign = ""
 signer = "ろう者・難聴者"
 note = "難聴とろうの世界を行き来してきた当事者の石川さとさん。手話動画で手話・ろうコミュニティ・街歩きなどを紹介"
+
+[[channel]]
+id = "UCRDxVKEZNB-kvPhLvzLd-dw"
+name = "佐賀県聴覚障害者サポートセンター"
+content = ["ニュース", "語り"]
+sign = ""
+signer = "ろう者"
+note = "佐賀県在住のろう者による手話の情報発信「手話で語るきらきら」"
+
+[[channel]]
+id = "UCavR6CTwjIjlNLrRWemgtBw"
+name = "沖縄DEAFシーサー"
+content = ["ニュース", "Vlog"]
+sign = ""
+signer = ""
+note = "沖縄のろう者グループ。手話ニュース ODN（Okinawa Deaf News）や交流会の記録"
