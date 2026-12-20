@@ -749,3 +749,19 @@ content = ["ニュース", "Vlog"]
 sign = ""
 signer = ""
 note = "沖縄のろう者グループ。手話ニュース ODN（Okinawa Deaf News）や交流会の記録"
+
+[[channel]]
+id = "UCAgdBia1kVCyyIsirI-iBxg"
+name = "日本手話・手話通訳の遠隔教育"
+content = ["学習"]
+sign = ""
+signer = ""
+note = "群馬大学の学生による手話単語クイズや手話べりなど、手話学習・普及の動画"
+
+[[channel]]
+id = "UCrc9guThvWdoWj8vJBII_gg"
+name = "うえま / 耳が聴こえないサッカーコーチ"
+content = ["語り", "学習"]
+sign = ""
+signer = "聴覚障害者"
+note = "生まれつき聴こえないデフサッカー男子日本代表監督が、手話や共生社会について発信"
