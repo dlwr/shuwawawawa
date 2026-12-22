@@ -765,3 +765,11 @@ content = ["語り", "学習"]
 sign = ""
 signer = "聴覚障害者"
 note = "生まれつき聴こえないデフサッカー男子日本代表監督が、手話や共生社会について発信"
+
+[[channel]]
+id = "UCmpdKk661yfZjHwZeiolEQg"
+name = "徒然なるままに、手話語り"
+content = ["語り"]
+sign = ""
+signer = ""
+note = "思いつくまま手話でつぶやく語り。日本語訳なし（金沢・各地の話題など）"
