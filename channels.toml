@@ -773,3 +773,11 @@ content = ["語り"]
 sign = ""
 signer = ""
 note = "思いつくまま手話でつぶやく語り。日本語訳なし（金沢・各地の話題など）"
+
+[[channel]]
+id = "UCva2dTKjwq3DYyLFF2g8d2A"
+name = "磯部大吾"
+content = ["語り", "学習"]
+sign = ""
+signer = ""
+note = "日々の気づきや手話表現を短く語る「手話去」シリーズ（359本以上、更新中）"
