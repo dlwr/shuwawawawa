@@ -781,3 +781,19 @@ content = ["語り", "学習"]
 sign = ""
 signer = ""
 note = "日々の気づきや手話表現を短く語る「手話去」シリーズ（359本以上、更新中）"
+
+[[channel]]
+id = "UCGgjMV5zQr43rTtqUL-N5Ew"
+name = "たつや🤟コーダの手話"
+content = ["学習"]
+sign = ""
+signer = "CODA"
+note = "ろう者の親を持つコーダが、病院・接客・災害時などの役立つ手話を1分で紹介"
+
+[[channel]]
+id = "UCWgDA5znbCteigVk2ewh-pQ"
+name = "めちゃ手話チャンネル"
+content = ["学習"]
+sign = ""
+signer = ""
+note = "手話単語の語源を知って覚えよう、という単語解説シリーズ"
