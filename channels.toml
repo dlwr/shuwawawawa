@@ -797,3 +797,11 @@ content = ["学習"]
 sign = ""
 signer = ""
 note = "手話単語の語源を知って覚えよう、という単語解説シリーズ"
+
+[[channel]]
+id = "UCk_GBYrAJnFqfw8x3rg0LAg"
+name = "アヤメちゃんねる"
+content = ["Vlog", "エンタメ"]
+sign = ""
+signer = "ろう者"
+note = "ろう者の女優志望が、手話と演技でろう者あるある・手話あるあるや旅Vlogを発信"
