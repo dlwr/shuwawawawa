@@ -805,3 +805,11 @@ content = ["Vlog", "エンタメ"]
 sign = ""
 signer = "ろう者"
 note = "ろう者の女優志望が、手話と演技でろう者あるある・手話あるあるや旅Vlogを発信"
+
+[[channel]]
+id = "UCNMh0csop45XxYU0itusr1Q"
+name = "JSL TIME"
+content = ["エンタメ"]
+sign = "日本手話"
+signer = "ろう者"
+note = "ろう者の第一言語である日本手話で映像制作をするグループ。食べ比べ企画などの映像を発信"
