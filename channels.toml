@@ -813,3 +813,11 @@ content = ["エンタメ"]
 sign = "日本手話"
 signer = "ろう者"
 note = "ろう者の第一言語である日本手話で映像制作をするグループ。食べ比べ企画などの映像を発信"
+
+[[channel]]
+id = "UCdNbc4s1BOiULqbx_8AlGug"
+name = "Mikanの手話ひろば"
+content = ["学習", "Vlog"]
+sign = ""
+signer = ""
+note = "沖縄の手話好きが、今日の手話テーマや沖縄・台湾のお出かけを手話で発信"
