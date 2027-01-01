@@ -821,3 +821,11 @@ content = ["学習", "Vlog"]
 sign = ""
 signer = ""
 note = "沖縄の手話好きが、今日の手話テーマや沖縄・台湾のお出かけを手話で発信"
+
+[[channel]]
+id = "UCl5IKpH2L1J_l_jmVV3Asfg"
+name = "手話で日本語♪渡辺貴子"
+content = ["学習", "語り"]
+sign = ""
+signer = "ろう者"
+note = "ろう者の渡辺貴子さんが、ことわざ・慣用句などの日本語を手話で解説。朝の手話ライブも配信"
