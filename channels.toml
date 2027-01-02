@@ -829,3 +829,19 @@ content = ["学習", "語り"]
 sign = ""
 signer = "ろう者"
 note = "ろう者の渡辺貴子さんが、ことわざ・慣用句などの日本語を手話で解説。朝の手話ライブも配信"
+
+[[channel]]
+id = "UCJl_Uu8Q6vG3cGaz6GdQZSQ"
+name = "横浜市聴覚障害者協会（はまデフ）"
+content = ["学習", "ニュース"]
+sign = ""
+signer = "ろう者"
+note = "横浜市の聴覚障害者団体。中高生向け手話教室やろうあ者日曜教室などのお知らせ・講座動画"
+
+[[channel]]
+id = "UC8Z4tWKHhr65RAAQcFsw8dw"
+name = "よしもと手話ブ！"
+content = ["エンタメ"]
+sign = ""
+signer = ""
+note = "よしもとによる手話のコント・漫才・ロケ企画。字幕なしの手話漫才も"
